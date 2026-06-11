@@ -3,7 +3,7 @@
 
 
 // Replace with your network credentials
-const char* ssid = "robot";
+const char* ssid = "II_Club";
 const char* password = "12345678";
 
 
