@@ -49,7 +49,7 @@ void loop() {
       delay(5000);
 
       stopMotors();
-      delay(200);
+      delay(600);
 
       turnRight();
       delay(150);      // ← Start here, increase by 50 each upload until 90°
